@@ -1,5 +1,5 @@
 Welcome to the CodingChallenge wiki!
 
-Need to handle exceptions
+1. Need to handle exceptions
 
-Need to validate input.
+1. Need to validate input.
